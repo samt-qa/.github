@@ -56,8 +56,8 @@
     <td width="42%" align="right" valign="middle" dir="rtl"><a href="https://github.com/samt-qa/open-hadith-data"><b>بيانات الحديث المفتوحة</b></a><br>نصوص أحاديث بصيغة JSON، قورنت بنسخ مستقلة.</td>
   </tr>
   <tr>
-    <td width="42%" valign="middle"><a href="https://github.com/samt-qa/khizanat-almaajim"><b>Khizanat al-Maʿajim</b></a><br>33 classical Arabic dictionaries in JSON, gathered by root.</td>
-    <td width="16%" align="center" valign="middle"><a href="https://github.com/samt-qa/khizanat-almaajim"><img src="images/khizanat-almaajim.png" width="64" height="64" alt="Khizanat al-Maʿajim"></a></td>
+    <td width="42%" valign="middle"><a href="https://github.com/samt-qa/khizanat-almaajim"><b>Khizanat al-Maajim</b></a><br>33 classical Arabic dictionaries in JSON, gathered by root.</td>
+    <td width="16%" align="center" valign="middle"><a href="https://github.com/samt-qa/khizanat-almaajim"><img src="images/khizanat-almaajim.png" width="64" height="64" alt="Khizanat al-Maajim"></a></td>
     <td width="42%" align="right" valign="middle" dir="rtl"><a href="https://github.com/samt-qa/khizanat-almaajim"><b>خزانة المعاجم</b></a><br>33 معجمًا من معاجم العربية التراثية بصيغة JSON، يجمعها الجذر.</td>
   </tr>
   <tr>
